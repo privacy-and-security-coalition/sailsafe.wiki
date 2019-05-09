@@ -1,1 +1,1 @@
-Privacy and Security Coalition 2019
+Privacy and Security Coalition - 2019
